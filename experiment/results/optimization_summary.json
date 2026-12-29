@@ -1,0 +1,16 @@
+{
+  "selected_baseline_model": "RBF SVM",
+  "selection_metric": "repeated_cv_macro_f1",
+  "cv_splits": 2,
+  "cv_repeats": 10,
+  "cv_total_fits": 20,
+  "cv_macro_f1": 0.5959959171977769,
+  "best_parameters": {
+    "C": 10,
+    "class_weight": null,
+    "gamma": "scale",
+    "pca_n_components": 30
+  },
+  "tuning_seconds": 2.7278862000002846,
+  "tuned_candidate_count": 36
+}
